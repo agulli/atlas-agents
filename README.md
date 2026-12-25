@@ -1,6 +1,10 @@
-# Atlas Agents — Hands-on AI Agents in Production
+# Atlas Agents — Companion Code
 
-This repository contains the source code, examples, and project implementations for the book **"Hands-on AI Agents"** — a practical, code-first guide to building AI agents and, more importantly, putting them into production.
+> **Companion codebase** for [*Building AI Agents: From Design Patterns to Production*](https://www.amazon.com/Building-AI-Agents-Patterns-Production/dp/3032390958/) by **Antonio Gulli** and **Anant Nawalgaria** (Springer · ISBN-10: `3032390958` · ISBN-13: `978-3-032-39095-0`).
+
+Most AI agent demos break under real-world traffic and messy state. The book — a direct companion to *Agentic Design Patterns* — turns core patterns (ReAct, Chain-of-Thought, Reflection, and Plan-and-Execute) into reliable production systems around the **Perceive → Plan → Act → Observe** loop. This repository contains every chapter's working implementation of **Atlas** plus extended `online/` examples.
+
+**Get the book on Amazon:** [Building AI Agents: From Design Patterns to Production](https://www.amazon.com/Building-AI-Agents-Patterns-Production/dp/3032390958/)
 
 ## 🚀 Book Overview
 

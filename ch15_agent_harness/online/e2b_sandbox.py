@@ -17,9 +17,7 @@ Requires: pip install e2b-code-interpreter ruff
 """
 
 import logging
-import subprocess
 from pathlib import Path
-from typing import Any
 
 from e2b_code_interpreter import Sandbox
 
@@ -45,7 +43,8 @@ class E2BAgentHarness(AgentHarness):
         self._sandbox: Sandbox | None = None
 
     def __enter__(self):
-        self._sandbox = Sandbox()
+        # E2B SDK v2 uses Sandbox.create() (Sandbox() is deprecated in v2)
+        self._sandbox = Sandbox.create()
         log.info("E2B sandbox started.")
         return self
 

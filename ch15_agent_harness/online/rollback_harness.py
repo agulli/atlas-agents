@@ -105,6 +105,7 @@ class RollbackHarness(AgentHarness):
     def _rollback(self, rel_path: str, target: Path) -> str:
         """Restore the original file content, or delete if it was new."""
         original = self._snapshots.get(rel_path)
+        self._retry_counts[rel_path] = 0
         if original is None:
             target.unlink(missing_ok=True)
             self._record(event="rollback", path=rel_path, action="deleted")
